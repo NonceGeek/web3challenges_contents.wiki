@@ -2,11 +2,11 @@
 
 * Solidity basic tutorial
 
-[basic tutorial](Solidity-basic.md)
+[basic tutorial](https://github.com/WeLightProject/web3challenges_contents/blob/main/Solidity-basic.md)
 
 * Solidity samples 
 
-[solidity samples](Solidity-samples.md)
+[solidity samples](https://github.com/WeLightProject/web3challenges_contents/blob/main/Solidity-samples.md)
 
 
 ## 0x02 Basic for Scaffold-eth
