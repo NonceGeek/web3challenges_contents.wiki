@@ -1,16 +1,13 @@
 ## 0x01 Basic for Solidity
 
-* Remix + Metamask tool use
+* Solidity basic tutorial
 
-Write smart contracts that store personal information on the chain, including nicknames, gender, hobbies, skills, and more.
+[basic tutorial](Solidity-basic.md)
 
-* upgrade contract(storage-logic-proxy)
+* Solidity samples 
 
-Implement an upgradeable contract, including data storage, logic, agent three levels.
+[solidity samples](Solidity-samples.md)
 
-* contract for tokens' swap 
-
-Write a smart contract that can realize the exchange of two tokens and set the exchange price in the contract
 
 ## 0x02 Basic for Scaffold-eth
 
